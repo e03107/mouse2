@@ -1,0 +1,22 @@
+# Unreal build artifacts
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# IDE
+.vs/
+.vscode/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userprefs
+
+# Plugin build products
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# OS junk
+.DS_Store
+Thumbs.db

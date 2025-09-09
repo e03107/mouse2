@@ -1,0 +1,16 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0",
+  "FriendlyName": "Multi Mouse",
+  "Description": "Read two physical mice via Windows Raw Input and expose to Blueprints.",
+  "Category": "Input",
+  "CreatedBy": "you",
+  "EnabledByDefault": true,
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "Modules": [
+  { "Name": "MultiMouse", "Type": "Runtime", "LoadingPhase": "PreDefault" }
+  ],
+  "SupportedTargetPlatforms": ["Win64"]
+}
